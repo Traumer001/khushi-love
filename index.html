@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Khushi ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="love-scene"></canvas>
+
+    <div class="orbit-name" id="orbit-name">
+      <div class="orbit-ring">
+        <span>K</span><span>H</span><span>U</span><span>S</span><span>H</span
+        ><span>I</span> <span>♥</span><span>♥</span><span>♥</span><span>♥</span
+        ><span>♥</span><span>♥</span>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <button id="music-toggle" class="music-button">♫ Play Our Music</button>
+      <div class="intro" id="intro">
+        <div class="eyebrow">A little universe made for</div>
+        <h1 class="name">KHUSHI <span>❤️</span></h1>
+        <p class="intro-text">
+          Some feelings are too beautiful<br />
+          to be hidden behind words.
+        </p>
+        <button id="start-btn">Enter My Heart ✨</button>
+      </div>
+
+      <section id="letter-screen" class="letter-screen hidden">
+        <div id="envelope-stage" class="envelope-stage">
+          <div class="envelope">
+            <div class="envelope-heart">❤️</div>
+            <div class="envelope-flap"></div>
+          </div>
+
+          <h2>A Letter For Khushi</h2>
+          <p>Something from my heart...</p>
+
+          <button id="open-envelope">Open My Letter 💌</button>
+        </div>
+
+        <div class="letter-card hidden" id="actual-letter">
+          <div class="mini-heart">♥</div>
+          <h2>Ek Sorry Dil Se, Khushi...</h2>
+          <div id="typed-message" class="letter-text"></div>
+          <div id="signature" class="signature"></div>
+
+          <button id="memory-btn" class="hidden">A Few Memories 📸</button>
+        </div>
+      </section>
+
+      <section id="memory-screen" class="memory-screen hidden">
+        <h2>Little Moments, Big Feelings ❤️</h2>
+        <p class="memory-subtitle">
+          Every memory has a little piece of my heart.
+        </p>
+
+        <div class="photo-grid">
+          <div class="photo-frame">
+            <img src="photos/photo1.jpg" alt="Memory 1" />
+            <span>Our little memory ❤️</span>
+          </div>
+          <div class="photo-frame">
+            <img src="photos/photo2.jpg" alt="Memory 2" />
+            <span>A moment I'll remember</span>
+          </div>
+          <div class="photo-frame">
+            <img src="photos/photo3.jpg" alt="Memory 3" />
+            <span>Just us ✨</span>
+          </div>
+        </div>
+
+        <h3 class="final-message">I LOVE YOU, KHUSHI ❤️</h3>
+        <div class="star-surprise">
+          <button id="star-btn">Make a Wish Under the Stars ✨</button>
+          <div id="star-message" class="hidden">
+            <div class="star-heart">💖</div>
+            <p>Somewhere in this universe,</p>
+            <h3>you will always be my favourite star, Khushi.</h3>
+            <p>And if I could make one wish tonight...</p>
+            <p>It would be to see you smile. ❤️</p>
+          </div>
+        </div>
+        <div class="photo-cube-section">
+          <h3>Our Little Universe ❤️</h3>
+
+          <div class="photo-cube">
+            <div class="cube">
+              <div class="cube-face face-front">
+                <img src="photos/photo1.jpg" alt="Khushi memory 1" />
+              </div>
+
+              <div class="cube-face face-right">
+                <img src="photos/photo2.jpg" alt="Khushi memory 2" />
+              </div>
+
+              <div class="cube-face face-left">
+                <img src="photos/photo3.jpg" alt="Khushi memory 3" />
+              </div>
+            </div>
+          </div>
+
+          <p class="cube-caption">Every side reminds me of you ✨</p>
+        </div>
+        <button id="rose-btn">A Rose For You 🌹</button>
+      </section>
+      <section id="rose-screen" class="rose-screen hidden">
+        <div class="rose-content">
+          <p class="rose-caption">A little flower, just for you</p>
+
+          <div class="rose-bouquet">
+            <div class="rose">🌹</div>
+            <div class="rose rose-left">🌹</div>
+            <div class="rose rose-right">🌹</div>
+          </div>
+
+          <h2>For Khushi ❤️</h2>
+
+          <p class="rose-note">
+            If I could, I'd give you a garden<br />
+            full of roses, just to see you smile.
+          </p>
+
+          <p class="rose-note">
+            You don't have to reply right away.<br />
+            I just wanted you to know that you matter to me.
+          </p>
+          <div class="secret-heart-section">
+            <h3>A Little Heart, A Little Secret 💗</h3>
+
+            <button id="secret-heart-btn" class="secret-heart-btn">💗</button>
+
+            <p id="secret-heart-message">
+              Tap the heart... there's something for you.
+            </p>
+          </div>
+          <button id="final-btn">One Last Message 💌</button>
+        </div>
+      </section>
+      <section id="final-screen" class="final-screen hidden">
+        <div class="final-card">
+          <div class="final-heart">♥</div>
+
+          <p class="final-small">One last thing...</p>
+
+          <h2>Khushi, You Are Special</h2>
+
+          <p class="final-text">
+            I can't change yesterday,<br />
+            but I can learn from it and do better tomorrow.
+          </p>
+
+          <p class="final-text">
+            I hope someday we can smile at these little moments again.<br />
+            Until then, take care of your heart. ❤️
+          </p>
+
+          <button id="celebrate-btn">Send a Little Love ✨</button>
+          <button id="heart-touch-btn">Touch My Heart ❤️</button>
+
+          <div id="heart-secret" class="hidden">
+            <p class="secret-message">
+              Khushi... ❤️<br /><br />
+              If my heart could speak,<br />
+              it would say your name<br />
+              in every beat.
+            </p>
+          </div>
+
+          <div id="celebration" class="celebration hidden">
+            <h3>Sending you a sky full of roses 🌹</h3>
+            <p>With love, always.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
